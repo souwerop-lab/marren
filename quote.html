@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Request a quote | Marren</title>
+<link rel="canonical" href="https://souwerop-lab.github.io/marren/quote.html">
+<meta name="theme-color" content="#F4F6F5">
+<!--seo-->
+<meta name="description" content="Build a quote request: pick pieces, finishes and quantities, see an estimated total and lead time, and send the request to Marren sales.">
+<!--/seo-->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=mxzv4r3t">
+</head>
+<body data-page="quote">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav class="pill-nav" aria-label="Main">
+  <a class="brand" href="index.html" aria-label="Marren home"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="12.5" height="12.5" rx="2.5" fill="#C9CFD0"/><rect x="14.5" y="1" width="12.5" height="12.5" rx="2.5" fill="#5E6F7C"/><rect x="1" y="14.5" width="12.5" height="12.5" rx="2.5" fill="#4B5E4A"/><rect x="14.5" y="14.5" width="12.5" height="12.5" rx="2.5" fill="#3A3F43"/></svg><span>Marren</span></a>
+  <div class="nav-links"><a href="collections.html">Collections</a><a href="configurator.html">Configurator</a><a href="projects.html">Projects</a><a href="trade.html">Trade</a><a href="craft.html">Craft</a><a href="contact.html">Contact</a></div>
+  <a class="nav-tel" href="tel:+16165550173">+1 616 555 0173</a>
+  <a class="btn btn-ink btn-q" href="quote.html">Quote<span class="q-count" data-q-count hidden>0</span></a>
+  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav" data-menu><span></span><span></span></button>
+</nav>
+<div class="mnav" id="mnav" hidden>
+  <a href="collections.html">Collections</a><a href="configurator.html">Configurator</a><a href="projects.html">Projects</a><a href="trade.html">Trade</a><a href="craft.html">Craft</a><a href="contact.html">Contact</a>
+  <a href="quote.html" class="mnav-q">Request a quote</a>
+  <a class="mnav-c" href="tel:+16165550173">+1 616 555 0173</a>
+  <a class="mnav-c" href="mailto:sales@marren.example">sales@marren.example</a>
+</div></header>
+<main id="main">
+<section class="ph"><div class="wrap"><h1>Request a quote</h1><p class="lead">A sales engineer replies with a fixed price within two business days.</p></div></section>
+  <section class="wrap qt" data-quote>
+    <div class="qt-list"><h2>Your list</h2><div data-q-lines aria-live="polite"></div>
+      <noscript><p class="note">Quote building needs JavaScript. Email <a href="mailto:sales@marren.example">sales@marren.example</a> with your list instead.</p></noscript>
+      <p class="note" data-q-warn hidden>Your browser blocks storage, so this list lasts only until you leave the page. Send the request before you navigate away.</p>
+      <div class="qt-empty" data-q-empty hidden><p>Your list is empty. Start with a popular piece, or <a href="collections.html">browse the collections</a>.</p><div class="qpop"><article class="qp"><img src="assets/img/anvil-chair-800.webp" width="168" height="126" alt="" loading="lazy"><div><h3>Anvil Chair</h3><p class="sku">From $385 · 5 weeks</p></div><button type="button" class="btn btn-ink" data-add="anvil-chair">Add</button></article><article class="qp"><img src="assets/img/hollis-lounge-800.webp" width="168" height="126" alt="" loading="lazy"><div><h3>Hollis Lounge Chair</h3><p class="sku">From $1,180 · 6 weeks</p></div><button type="button" class="btn btn-ink" data-add="hollis-lounge">Add</button></article><article class="qp"><img src="assets/img/tern-cafe-table-800.webp" width="168" height="126" alt="" loading="lazy"><div><h3>Tern Café Table</h3><p class="sku">From $460 · 6 weeks</p></div><button type="button" class="btn btn-ink" data-add="tern-cafe-table">Add</button></article></div></div>
+      <dl class="qt-tot" data-q-tot hidden><div><dt>Pieces</dt><dd data-q-n>0</dd></div><div><dt>Estimated total</dt><dd data-q-sum>$0</dd></div><div><dt>Longest lead time</dt><dd data-q-lead>–</dd></div></dl>
+      <p class="note" data-q-note hidden>Example prices at list, before trade discount, freight and tax. The priced quote you receive fixes all of them and is valid for 30 days.</p></div>
+    <div class="card qt-form"><form data-form="quote" novalidate><h2>Your details</h2>
+      <div class="two"><div class="fld" data-fld="name">
+  <label for="f-name">Full name</label>
+  <input id="f-name" name="name" type="text" placeholder="" autocomplete="name" required>
+  <p class="err" data-err hidden></p></div><div class="fld" data-fld="email">
+  <label for="f-email">Work email</label>
+  <input id="f-email" name="email" type="email" placeholder="" autocomplete="email" required>
+  <p class="err" data-err hidden></p></div></div>
+      <div class="two"><div class="fld" data-fld="company">
+  <label for="f-company">Company</label>
+  <input id="f-company" name="company" type="text" placeholder="" autocomplete="organization" required>
+  <p class="err" data-err hidden></p></div><div class="fld" data-fld="phone">
+  <label for="f-phone">Phone</label>
+  <input id="f-phone" name="phone" type="tel" placeholder="+1 555 555 0100" autocomplete="tel" required inputmode="tel">
+  <p class="hint">US format, 10 digits.</p><p class="err" data-err hidden></p></div></div>
+      <div class="two"><div class="fld" data-fld="location">
+  <label for="f-location">Project city and state</label>
+  <input id="f-location" name="location" type="text" placeholder="Columbus, OH" required>
+  <p class="err" data-err hidden></p></div><div class="fld" data-fld="window"><label for="f-window">Delivery window</label><select id="f-window" name="window" required><option value="">Select…</option><option>Within 8 weeks</option><option>8–⁠12 weeks</option><option>3–⁠6 months</option><option>Not decided</option></select><p class="err" data-err hidden></p></div></div>
+      <fieldset class="chipset"><legend>Project type</legend><div class="chips"><label class="chip"><input type="radio" name="type" value="Café or restaurant" checked><span>Café or restaurant</span></label><label class="chip"><input type="radio" name="type" value="Office"><span>Office</span></label><label class="chip"><input type="radio" name="type" value="Hotel"><span>Hotel</span></label><label class="chip"><input type="radio" name="type" value="Other"><span>Other</span></label></div></fieldset>
+      <div class="fld" data-fld="note">
+  <label for="f-note">Notes <span class="opt">optional</span></label>
+  <textarea id="f-note" name="note" rows="3" placeholder="Drawings, custom sizes, trade account number…"></textarea>
+  <p class="err" data-err hidden></p></div>
+      <button class="btn btn-ink wide" type="submit" data-q-submit>Send quote request</button><p class="demo-n">Demo: no data is sent.</p></form>
+      <div class="done" data-done hidden tabindex="-1"><span class="tick" aria-hidden="true">✓</span><h3>Request sent</h3><p data-done-text></p><button type="button" class="btn btn-line" data-edit>Edit details</button></div></div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand"><a class="brand" href="index.html" aria-label="Marren home"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="12.5" height="12.5" rx="2.5" fill="#C9CFD0"/><rect x="14.5" y="1" width="12.5" height="12.5" rx="2.5" fill="#5E6F7C"/><rect x="1" y="14.5" width="12.5" height="12.5" rx="2.5" fill="#4B5E4A"/><rect x="14.5" y="14.5" width="12.5" height="12.5" rx="2.5" fill="#3A3F43"/></svg><span>Marren</span></a>
+      <p>Contract furniture for cafés, offices and hotels. Made in Grand Rapids, Michigan.</p></div>
+    <div><h2 class="foot-h">Collections</h2><ul><li><a href="collection-hollis.html">Hollis</a> <span class="dim">Lounge seating</span></li><li><a href="collection-anvil.html">Anvil</a> <span class="dim">Café seating</span></li><li><a href="collection-tern.html">Tern</a> <span class="dim">Tables</span></li><li><a href="collection-kiln.html">Kiln</a> <span class="dim">Guest room</span></li><li><a href="collection-oriel.html">Oriel</a> <span class="dim">Banquettes and screens</span></li></ul></div>
+    <div><h2 class="foot-h">Company</h2><ul><li><a href="collections.html">Collections</a></li><li><a href="configurator.html">Configurator</a></li><li><a href="projects.html">Projects</a></li><li><a href="trade.html">Trade</a></li><li><a href="craft.html">Craft</a></li><li><a href="contact.html">Contact</a></li><li><a href="quote.html">Request a quote</a></li></ul></div>
+    <div><h2 class="foot-h">Showroom</h2><p>Marren Showroom, 410 Wealthy Street SE<br>Grand Rapids, MI 49503</p><p>Showroom Mon–Fri 9:00–⁠17:00 ET, by appointment on Saturdays</p>
+      <p><a href="mailto:sales@marren.example">sales@marren.example</a><br><a href="tel:+16165550173">+1 616 555 0173</a></p></div>
+  </div>
+  <div class="wrap foot-base"><p class="demo">Demo project. The company is fictional.</p><p><a href="privacy.html">Privacy</a> · <a href="privacy.html#terms">Terms</a> · No cookies, no tracking.</p></div>
+</footer>
+<div class="toast" data-toast role="status" aria-live="polite" hidden></div>
+<script src="assets/catalog.js?v=mxzv4r3t"></script>
+<script src="assets/site.js?v=mxzv4r3t" defer></script>
+</body>
+</html>

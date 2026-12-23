@@ -1,0 +1,54 @@
+# Marren
+
+> Demo project: Marren, a fictional contract furniture maker in Grand Rapids, Michigan. Five collections, a chair configurator and a quote request cart for designers, builders and dealers.
+
+## About
+
+Fictional maker of contract furniture for cafés, offices and hotels, made in Grand Rapids, Michigan.
+
+- Location: 410 Wealthy Street SE, Grand Rapids, MI, 49503, US
+- Area served: United States, Canada
+- Opening hours: Mo-Fr 09:00-17:00
+
+## Services and prices
+
+- Hollis lounge seating: Lounge chair and sofa in wool with a steel or ash frame. — from 1,180 USD
+- Anvil café seating: Stackable ash chair and counter stool. — from 340 USD
+- Tern tables: Terrazzo café tables and ash meeting tables. — from 460 USD
+- Kiln guest room furniture: Upholstered headboard bed and wall-hung nightstand for hotels. — from 610 USD
+- Oriel banquettes and screens: Modular banquette and acoustic screens. — from 980 USD
+
+## Contact
+
+- Email: sales@marren.example
+- Phone: +1 616 555 0173
+- Address: 410 Wealthy Street SE, Grand Rapids, MI, 49503, US
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/marren/): Marren: contract furniture for cafés, offices and hotels
+- [Anvil collection | Marren](https://souwerop-lab.github.io/marren/collection-anvil.html)
+- [Hollis collection | Marren](https://souwerop-lab.github.io/marren/collection-hollis.html)
+- [Kiln collection | Marren](https://souwerop-lab.github.io/marren/collection-kiln.html)
+- [Oriel collection | Marren](https://souwerop-lab.github.io/marren/collection-oriel.html)
+- [Tern collection | Marren](https://souwerop-lab.github.io/marren/collection-tern.html)
+- [Collections | Marren](https://souwerop-lab.github.io/marren/collections.html)
+- [Hollis Lounge configurator | Marren](https://souwerop-lab.github.io/marren/configurator.html)
+- [Contact and showroom | Marren](https://souwerop-lab.github.io/marren/contact.html)
+- [Craft and quality | Marren](https://souwerop-lab.github.io/marren/craft.html)
+- [Lighthouse Report](https://souwerop-lab.github.io/marren/lh/desktop.report.html)
+- [Lighthouse Report](https://souwerop-lab.github.io/marren/lh/mobile.report.html)
+- [Privacy and terms | Marren](https://souwerop-lab.github.io/marren/privacy.html)
+- [Anvil Chair | Marren](https://souwerop-lab.github.io/marren/product-anvil-chair.html)
+- [Anvil Counter Stool | Marren](https://souwerop-lab.github.io/marren/product-anvil-stool.html)
+- [Hollis Lounge Chair | Marren](https://souwerop-lab.github.io/marren/product-hollis-lounge.html)
+- [Hollis Sofa, 2-seat | Marren](https://souwerop-lab.github.io/marren/product-hollis-sofa.html)
+- [Kiln Bed, King | Marren](https://souwerop-lab.github.io/marren/product-kiln-bed.html)
+- [Kiln Nightstand | Marren](https://souwerop-lab.github.io/marren/product-kiln-nightstand.html)
+- [Oriel Banquette, 3-seat module | Marren](https://souwerop-lab.github.io/marren/product-oriel-banquette.html)
+- [Oriel Acoustic Screen | Marren](https://souwerop-lab.github.io/marren/product-oriel-screen.html)
+- [Tern Café Table | Marren](https://souwerop-lab.github.io/marren/product-tern-cafe-table.html)
+- [Tern Meeting Table, 10 ft | Marren](https://souwerop-lab.github.io/marren/product-tern-meeting.html)
+- [Projects | Marren](https://souwerop-lab.github.io/marren/projects.html)
+- [Request a quote | Marren](https://souwerop-lab.github.io/marren/quote.html)
+- [Trade program and samples | Marren](https://souwerop-lab.github.io/marren/trade.html)
